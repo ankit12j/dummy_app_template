@@ -59,3 +59,7 @@ Open http://localhost:8000. The Vite dev server is available at http://localhost
     └── test_api.py
 ```
 Git Demo Line
+
+
+## New Feature
+Inventory Management
