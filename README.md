@@ -63,3 +63,6 @@ Git Demo Line
 
 ## New Feature
 Inventory Management
+
+## Pull Request Practice
+This change will be submitted through a GitHub Pull Request.
